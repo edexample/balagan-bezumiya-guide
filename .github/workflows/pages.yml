@@ -39,6 +39,7 @@ jobs:
           python scripts/build.py --check
           node --check src/app.js
           node --check src/build-planner.js
+          node --check src/skill-planner.js
           node scripts/check.cjs
       - name: Rebuild standalone site
         run: python scripts/build.py

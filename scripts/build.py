@@ -77,7 +77,7 @@ def build(hosted=False, output=None, check=False):
         html = html.replace("Данные и изображения встроены в файл; соединение с интернетом не требуется.", "Игровая база включена в гайд. Для полностью автономного использования скачайте HTML в разделе сохранений.")
     values = {
         "__STYLES__": load_text("src", "app.css"),
-        "__SCRIPT__": load_text("src", "build-planner.js") + "\n" + load_text("src", "app.js"),
+        "__SCRIPT__": load_text("src", "build-planner.js") + "\n" + load_text("src", "skill-planner.js") + "\n" + load_text("src", "app.js"),
         "__DATA__": safe_json_script(raw_data),
         "__ASSETS__": safe_json_script(json.dumps(asset_map(hosted, output, check), separators=(",", ":"))),
     }
