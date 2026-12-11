@@ -15,7 +15,7 @@ def load_text(*parts):
     return ROOT.joinpath(*parts).read_text(encoding="utf-8")
 
 
-def asset_map():
+def asset_map(hosted=False, output=None, check=False):
     catalog = json.loads(load_text("assets", "catalog.json"))
     asset_root = (ROOT / "assets").resolve()
     data = {}
@@ -29,7 +29,18 @@ def asset_map():
         mime = entry["mime"]
         if mime not in {"image/png", "image/webp", "image/jpeg", "image/svg+xml"}:
             raise ValueError(f"Unsupported image type: {mime}")
-        data[url] = f"data:{mime};base64," + base64.b64encode(image).decode("ascii")
+        if hosted:
+            relative = "assets/" + entry["file"]
+            dest = output.parent / relative
+            if check:
+                if not dest.exists() or dest.read_bytes() != image:
+                    raise ValueError(f"Generated asset missing or stale: {relative}")
+            elif not dest.exists() or dest.read_bytes() != image:
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(image)
+            data[url] = "./" + relative
+        else:
+            data[url] = f"data:{mime};base64," + base64.b64encode(image).decode("ascii")
     return data
 
 
@@ -38,7 +49,7 @@ def safe_json_script(text):
     return re.sub(r"</", r"<\\/", text)
 
 
-def build():
+def build(hosted=False, output=None, check=False):
     html = load_text("src", "index.html")
     raw_data = load_text("data", "game.json")
     game = json.loads(raw_data)
@@ -49,11 +60,14 @@ def build():
         raise ValueError("Duplicate hero ID")
     if [r["n"] for r in game["rounds"]] != list(range(1, 16)):
         raise ValueError("Round sequence must be 1 through 15")
+    if hosted:
+        html = html.replace("img-src data:;", "img-src 'self' data:;")
+        html = html.replace("Данные и изображения встроены в файл; соединение с интернетом не требуется.", "Игровая база включена в гайд. Для полностью автономного использования скачайте HTML в разделе сохранений.")
     values = {
         "__STYLES__": load_text("src", "app.css"),
         "__SCRIPT__": load_text("src", "app.js"),
         "__DATA__": safe_json_script(raw_data),
-        "__ASSETS__": safe_json_script(json.dumps(asset_map())),
+        "__ASSETS__": safe_json_script(json.dumps(asset_map(hosted, output, check), separators=(",", ":"))),
     }
     for placeholder in values:
         if html.count(placeholder) != 1:
@@ -64,20 +78,24 @@ def build():
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=ROOT / "docs/index.html")
+    parser.add_argument("--output", type=Path, help="Build a standalone offline HTML at this path")
     parser.add_argument("--check", action="store_true", help="Verify the existing output is up to date")
     args = parser.parse_args()
-    result = build().encode("utf-8")
-    dest = args.output.resolve()
-    if args.check:
-        if not dest.exists() or dest.read_bytes() != result:
-            print(f"Generated file is missing or stale: {dest}", file=sys.stderr)
-            return 1
-        print(f"Up to date: {dest.name} ({len(result):,} bytes)")
-    else:
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(result)
-        print(f"Built {dest.name} ({len(result):,} bytes)")
+    targets = [(False, args.output.resolve())] if args.output else [
+        (True, ROOT / "docs/index.html"),
+        (False, ROOT / "docs/offline.html"),
+    ]
+    for hosted, dest in targets:
+        result = build(hosted, dest, args.check).encode("utf-8")
+        if args.check:
+            if not dest.exists() or dest.read_bytes() != result:
+                print(f"Generated file is missing or stale: {dest}", file=sys.stderr)
+                return 1
+            print(f"Up to date: {dest.name} ({len(result):,} bytes)")
+        else:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(result)
+            print(f"Built {dest.name} ({len(result):,} bytes)")
     return 0
 
 
