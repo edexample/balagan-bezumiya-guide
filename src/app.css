@@ -146,3 +146,19 @@ dialog h2{font-size:24px;color:#e8d5b6}dialog .entry{border-color:#493951}
 
 /* Download the same standalone file in a hosted browser. */
 .download-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 12px;border:1px solid #84718b;border-radius:var(--radius);background:var(--panel2);color:var(--accent);font-size:13px;font-weight:600;text-decoration:none}.download-link:hover{border-color:var(--gold)}.download-link:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+
+/* Contextual build route, compact enough to use at the shop between rounds. */
+.planner-box{border:1px solid var(--line);border-left:3px solid #9b835f;background:#211b2b;padding:12px;border-radius:10px}
+.planner-kicker{color:var(--gold);font-size:10px;letter-spacing:.04em;margin-bottom:4px}
+.planner-box h4{font-size:16px;margin:0 0 3px}
+.planner-priority{color:#d6bf9e;line-height:1.4;margin-bottom:5px}
+.planner-route{border-top:1px solid var(--line);padding:10px 0 3px;margin-top:8px}
+.planner-tag{font-size:10px;color:var(--gold);margin-bottom:2px}
+.planner-route small{display:block;font-size:11px;line-height:1.4;color:var(--muted)}
+.planner-parts{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:7px}
+.planner-parts>span{font-size:11px;padding:3px 5px;display:inline-flex;gap:4px;align-items:center;background:#30263b;border-radius:5px;color:#e0cedf}
+.planner-parts>.icon,.planner-parts .icon{width:24px;height:18px}
+.planner-parts>span:first-child{background:transparent;padding-left:0;color:var(--muted)}
+.planner-souvenir{margin-top:5px}
+.planner-alts summary{color:#d6bf9e;font-size:12px;cursor:pointer}
+.planner-routes{margin-bottom:8px}

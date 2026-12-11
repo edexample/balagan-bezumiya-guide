@@ -1,0 +1,3823 @@
+{
+  "version": 1,
+  "labels": {
+    "dmg": "урон атаки",
+    "crit": "критический урон",
+    "proc": "эффекты от атак",
+    "range": "дальность атаки",
+    "spell": "усиление урона заклинаний",
+    "cd": "сокращение перезарядки",
+    "mana": "запас маны",
+    "mregen": "восстановление маны",
+    "hp": "здоровье",
+    "regen": "регенерация здоровья",
+    "heal": "лечение и его усиление",
+    "armor": "броня и физическая защита",
+    "mres": "защита от магии",
+    "life": "вампиризм атак",
+    "slife": "вампиризм заклинаний",
+    "str": "сила",
+    "agi": "ловкость",
+    "int": "интеллект",
+    "move": "мобильность",
+    "control": "контроль",
+    "team": "командная польза",
+    "summon": "призывы",
+    "target": "направленные заклинания",
+    "aoe": "прорубающий и массовый урон атак",
+    "area": "площадь и массовые заклинания",
+    "status": "защита от эффектов",
+    "shred": "снижение брони",
+    "attr": "атрибуты",
+    "cast": "дальность применения",
+    "as": "скорость атак",
+    "magic": "дополнительный магический урон"
+  },
+  "heroes": {
+    "arc_warden": {
+      "features": [
+        "cd",
+        "mana",
+        "spell",
+        "proc",
+        "int",
+        "as"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Mjollnir",
+        "Timeless Relic"
+      ]
+    },
+    "axe": {
+      "features": [
+        "armor",
+        "hp",
+        "regen",
+        "control",
+        "str",
+        "cd"
+      ],
+      "targets": [
+        "Vanguard",
+        "Giant's Ring",
+        "Shiva's Guard"
+      ]
+    },
+    "bex": {
+      "features": [
+        "summon",
+        "spell",
+        "cd",
+        "mana",
+        "control",
+        "hp"
+      ],
+      "targets": [
+        "Book of the Dead",
+        "Timeless Relic",
+        "Octarine Core"
+      ]
+    },
+    "crystal_maiden": {
+      "features": [
+        "mana",
+        "spell",
+        "cd",
+        "team",
+        "int",
+        "control"
+      ],
+      "targets": [
+        "Guardian Greaves",
+        "Timeless Relic",
+        "Telescope"
+      ]
+    },
+    "dark_seer": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "armor",
+        "team",
+        "int"
+      ],
+      "targets": [
+        "Shiva's Guard",
+        "Spell Prism",
+        "Arcanist's Armor"
+      ]
+    },
+    "dawnbreaker": {
+      "features": [
+        "str",
+        "heal",
+        "dmg",
+        "hp",
+        "life",
+        "armor"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Giant's Ring",
+        "Satanic"
+      ]
+    },
+    "dazzle": {
+      "features": [
+        "heal",
+        "team",
+        "cd",
+        "mana",
+        "int",
+        "control"
+      ],
+      "targets": [
+        "Guardian Greaves",
+        "Wand of the Brine",
+        "Spell Prism"
+      ]
+    },
+    "gyrocopter": {
+      "features": [
+        "dmg",
+        "proc",
+        "as",
+        "range",
+        "crit",
+        "life"
+      ],
+      "targets": [
+        "Mjollnir",
+        "Ballista",
+        "Treads of Ermacor"
+      ]
+    },
+    "hoodwink": {
+      "features": [
+        "dmg",
+        "proc",
+        "cd",
+        "control",
+        "range",
+        "crit"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Ballista",
+        "Timeless Relic"
+      ]
+    },
+    "invoker": {
+      "features": [
+        "int",
+        "cd",
+        "mana",
+        "spell",
+        "control",
+        "target"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Devil's Will"
+      ]
+    },
+    "keeper_of_the_light": {
+      "features": [
+        "mana",
+        "cd",
+        "team",
+        "spell",
+        "cast",
+        "heal"
+      ],
+      "targets": [
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism"
+      ]
+    },
+    "kez": {
+      "features": [
+        "dmg",
+        "life",
+        "crit",
+        "as",
+        "move",
+        "status"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Vindicator's Axe",
+        "Penta-Edged Sword"
+      ]
+    },
+    "kunkka": {
+      "features": [
+        "dmg",
+        "crit",
+        "str",
+        "hp",
+        "armor",
+        "shred"
+      ],
+      "targets": [
+        "Daedalus",
+        "Penta-Edged Sword",
+        "Havoc Hammer"
+      ]
+    },
+    "largo": {
+      "features": [
+        "str",
+        "cd",
+        "heal",
+        "spell",
+        "mana",
+        "team"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Giant's Ring",
+        "Spell Prism"
+      ]
+    },
+    "legion_commander": {
+      "features": [
+        "regen",
+        "hp",
+        "heal",
+        "str",
+        "armor",
+        "cd"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Paladin Sword",
+        "Arcanist's Armor"
+      ]
+    },
+    "lina": {
+      "features": [
+        "spell",
+        "cd",
+        "int",
+        "as",
+        "dmg",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Parasma",
+        "Spell Prism"
+      ]
+    },
+    "marci": {
+      "features": [
+        "as",
+        "dmg",
+        "life",
+        "heal",
+        "team",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Vindicator's Axe",
+        "Satanic"
+      ]
+    },
+    "mars": {
+      "features": [
+        "armor",
+        "str",
+        "hp",
+        "dmg",
+        "control",
+        "crit"
+      ],
+      "targets": [
+        "Havoc Hammer",
+        "Giant's Ring",
+        "Penta-Edged Sword"
+      ]
+    },
+    "mirana": {
+      "features": [
+        "spell",
+        "cast",
+        "cd",
+        "mana",
+        "team",
+        "dmg"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Trident"
+      ]
+    },
+    "muerta": {
+      "features": [
+        "dmg",
+        "as",
+        "proc",
+        "range",
+        "crit",
+        "spell"
+      ],
+      "targets": [
+        "Ballista",
+        "Mjollnir",
+        "Vindicator's Axe"
+      ]
+    },
+    "oracle": {
+      "features": [
+        "heal",
+        "cd",
+        "mana",
+        "team",
+        "control",
+        "spell"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Spell Prism",
+        "Telescope"
+      ]
+    },
+    "shredder": {
+      "features": [
+        "cd",
+        "armor",
+        "spell",
+        "mana",
+        "hp",
+        "str"
+      ],
+      "targets": [
+        "Shiva's Guard",
+        "Spell Prism",
+        "Giant's Ring"
+      ]
+    },
+    "snapfire": {
+      "features": [
+        "proc",
+        "dmg",
+        "as",
+        "cd",
+        "spell",
+        "range"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Ballista",
+        "Treads of Ermacor"
+      ]
+    },
+    "sniper": {
+      "features": [
+        "range",
+        "dmg",
+        "as",
+        "crit",
+        "proc",
+        "agi"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze",
+        "Daedalus"
+      ]
+    },
+    "spirit_breaker": {
+      "features": [
+        "move",
+        "str",
+        "control",
+        "cd",
+        "hp",
+        "armor"
+      ],
+      "targets": [
+        "Slippers of the Abyss",
+        "Havoc Hammer",
+        "Giant's Ring"
+      ]
+    },
+    "techies": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "control",
+        "int"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Devil's Will"
+      ]
+    },
+    "troll_warlord": {
+      "features": [
+        "dmg",
+        "as",
+        "life",
+        "crit",
+        "agi",
+        "proc"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Satanic",
+        "Paladin Sword"
+      ]
+    },
+    "ursa": {
+      "features": [
+        "as",
+        "life",
+        "dmg",
+        "status",
+        "hp",
+        "armor"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "venomancer": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "summon",
+        "mana",
+        "team"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Book of the Dead"
+      ]
+    },
+    "void_spirit": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "control",
+        "hp",
+        "status"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Trident",
+        "Timeless Relic"
+      ]
+    },
+    "windrunner": {
+      "features": [
+        "dmg",
+        "proc",
+        "range",
+        "as",
+        "cd",
+        "cast"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze",
+        "Trident"
+      ]
+    }
+  },
+  "souvenirs": {
+    "item_dark_carnival_relic_adepts_talon": {
+      "features": [
+        "dmg",
+        "life",
+        "status",
+        "crit",
+        "hp"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_admirals_cutlass": {
+      "features": [
+        "str",
+        "dmg",
+        "crit",
+        "aoe",
+        "hp"
+      ],
+      "targets": [
+        "Penta-Edged Sword",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_aether_echoes": {
+      "features": [
+        "cd",
+        "dmg",
+        "mana",
+        "spell",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_aggrons_lucky_tibia": {
+      "features": [
+        "cd",
+        "mana",
+        "mregen",
+        "spell"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Octarine Core"
+      ]
+    },
+    "item_dark_carnival_relic_holy_persuasion": {
+      "features": [
+        "area",
+        "control",
+        "summon",
+        "hp"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_arctic_coat": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "armor",
+        "status"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Black King Bar"
+      ]
+    },
+    "item_dark_carnival_relic_attunement_core": {
+      "features": [
+        "cd",
+        "mana",
+        "attr",
+        "proc",
+        "dmg"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Apex"
+      ]
+    },
+    "item_dark_carnival_relic_autocannon": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_aviators_radio": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_counter_helix": {
+      "features": [
+        "dmg",
+        "as",
+        "armor",
+        "aoe"
+      ],
+      "targets": [
+        "Havoc Hammer",
+        "Penta-Edged Sword"
+      ]
+    },
+    "item_dark_carnival_relic_dark_rift_scythe": {
+      "features": [
+        "dmg",
+        "crit",
+        "aoe",
+        "as"
+      ],
+      "targets": [
+        "Battle Fury",
+        "Penta-Edged Sword"
+      ]
+    },
+    "item_dark_carnival_relic_juxtapose": {
+      "features": [
+        "as",
+        "dmg",
+        "proc",
+        "agi",
+        "attr"
+      ],
+      "targets": [
+        "Manta Style",
+        "Apex"
+      ]
+    },
+    "item_dark_carnival_relic_wisp_spirits": {
+      "features": [
+        "attr",
+        "str",
+        "agi",
+        "int"
+      ],
+      "targets": [
+        "Apex",
+        "Treads of Ermacor",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_bandits_net": {
+      "features": [
+        "cd",
+        "control",
+        "spell",
+        "mana",
+        "cast"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_barbed_plate": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "slife",
+        "armor"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_bear_scouts_sash": {
+      "features": [
+        "cd",
+        "mana",
+        "summon",
+        "as",
+        "dmg"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Octarine Core"
+      ]
+    },
+    "item_dark_carnival_relic_behemoths_sinew": {
+      "features": [
+        "spell",
+        "cd",
+        "cast",
+        "mana",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_berserkers_kit": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "mana",
+        "dmg"
+      ],
+      "targets": [
+        "Trident",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_bladed_fletchettes": {
+      "features": [
+        "cd",
+        "team",
+        "move",
+        "mres",
+        "armor"
+      ],
+      "targets": [
+        "Force Boots",
+        "Boots of Bearing"
+      ]
+    },
+    "item_dark_carnival_relic_blastfire_wraith": {
+      "features": [
+        "as",
+        "proc",
+        "spell",
+        "dmg",
+        "range"
+      ],
+      "targets": [
+        "Mjollnir",
+        "Ballista",
+        "Parasma"
+      ]
+    },
+    "item_dark_carnival_relic_bloated_bilesac": {
+      "features": [
+        "summon",
+        "cd",
+        "spell",
+        "control",
+        "mana"
+      ],
+      "targets": [
+        "Book of the Dead",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_red_mist_war_drum": {
+      "features": [
+        "armor",
+        "hp",
+        "regen",
+        "control",
+        "str"
+      ],
+      "targets": [
+        "Vermillion Robe",
+        "Giant's Ring",
+        "Crimson Guard"
+      ]
+    },
+    "item_dark_carnival_relic_bloody_stew": {
+      "features": [
+        "heal",
+        "regen",
+        "life",
+        "team",
+        "cd"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_bombastic_ordnance": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_boomstick": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "cast",
+        "str"
+      ],
+      "targets": [
+        "Havoc Hammer",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_bottomless_gullet": {
+      "features": [
+        "str",
+        "hp",
+        "cd",
+        "heal",
+        "target"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_sun_beam": {
+      "features": [
+        "str",
+        "cd",
+        "heal",
+        "hp",
+        "mana"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_brightest_core": {
+      "features": [
+        "dmg",
+        "range",
+        "spell",
+        "cd",
+        "proc"
+      ],
+      "targets": [
+        "Ballista",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_bronze_legion_emblem": {
+      "features": [
+        "spell",
+        "str",
+        "hp",
+        "armor",
+        "area"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_resounding_gong": {
+      "features": [
+        "cd",
+        "control",
+        "spell",
+        "mana",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_healing_ward": {
+      "features": [
+        "hp",
+        "heal",
+        "regen",
+        "team"
+      ],
+      "targets": [
+        "Heart of Tarrasque",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_captains_wheel": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "mana",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_celestial_saddle": {
+      "features": [
+        "spell",
+        "cd",
+        "heal",
+        "team",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Telescope"
+      ]
+    },
+    "item_dark_carnival_relic_chaotic_sacrifice": {
+      "features": [
+        "team",
+        "summon",
+        "hp",
+        "armor"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_chilling_cane": {
+      "features": [
+        "mregen",
+        "mana",
+        "spell",
+        "int",
+        "cd"
+      ],
+      "targets": [
+        "Kaya",
+        "Timeless Relic",
+        "Starforge"
+      ]
+    },
+    "item_dark_carnival_relic_purification": {
+      "features": [
+        "heal",
+        "regen",
+        "hp",
+        "cd",
+        "team"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_claddish_cutlass": {
+      "features": [
+        "dmg",
+        "crit",
+        "shred",
+        "move",
+        "str"
+      ],
+      "targets": [
+        "Penta-Edged Sword",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_clasureme_cloak": {
+      "features": [
+        "hp",
+        "armor",
+        "mres",
+        "regen"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_cluster_charge": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "area",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_colosseum": {
+      "features": [
+        "cd",
+        "control",
+        "armor",
+        "hp",
+        "mana"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_commanders_warhorn": {
+      "features": [
+        "team",
+        "cd",
+        "hp",
+        "armor",
+        "str"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_conifer_caltrops": {
+      "features": [
+        "move",
+        "dmg",
+        "proc",
+        "cd",
+        "crit"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Slippers of the Abyss"
+      ]
+    },
+    "item_dark_carnival_relic_curse_whistle": {
+      "features": [
+        "heal",
+        "team",
+        "cd",
+        "slife",
+        "mana"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_damathryx_belt": {
+      "features": [
+        "move",
+        "heal",
+        "regen",
+        "team",
+        "cd"
+      ],
+      "targets": [
+        "Force Boots",
+        "Boots of Bearing"
+      ]
+    },
+    "item_dark_carnival_relic_deadeye_flintlocks": {
+      "features": [
+        "dmg",
+        "proc",
+        "as",
+        "cd",
+        "range"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_dezun_charm": {
+      "features": [
+        "heal",
+        "cd",
+        "team",
+        "mana",
+        "armor"
+      ],
+      "targets": [
+        "Guardian Greaves",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_dimensional_blade": {
+      "features": [
+        "cd",
+        "dmg",
+        "crit",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Trident",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_dirty_claws": {
+      "features": [
+        "cd",
+        "spell",
+        "slife",
+        "mana",
+        "as"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Bloodstone"
+      ]
+    },
+    "item_dark_carnival_relic_double_bubble": {
+      "features": [
+        "dmg",
+        "range",
+        "proc",
+        "crit",
+        "cd"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_dragon_shells": {
+      "features": [
+        "spell",
+        "cd",
+        "cast",
+        "mana",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_dancing_dragon": {
+      "features": [
+        "spell",
+        "cd",
+        "cast",
+        "control",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_drum_magazine": {
+      "features": [
+        "dmg",
+        "crit",
+        "as",
+        "proc",
+        "range"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_engorgers_orb": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_executioners_whetstone": {
+      "features": [
+        "cd",
+        "mana",
+        "control",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Octarine Core"
+      ]
+    },
+    "item_dark_carnival_relic_proximity_mine": {
+      "features": [
+        "move",
+        "spell",
+        "control"
+      ],
+      "targets": [
+        "Force Boots",
+        "Slippers of the Abyss"
+      ]
+    },
+    "item_dark_carnival_relic_false_prophets_manuscripts": {
+      "features": [
+        "cd",
+        "team",
+        "heal",
+        "mana",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_fatespinners_threads": {
+      "features": [
+        "cd",
+        "team",
+        "heal",
+        "control",
+        "mana"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_fertile_wraps": {
+      "features": [
+        "summon",
+        "control",
+        "cd",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Book of the Dead",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_kraken_shell": {
+      "features": [
+        "armor",
+        "hp",
+        "regen",
+        "status"
+      ],
+      "targets": [
+        "Vanguard",
+        "Crimson Guard"
+      ]
+    },
+    "item_dark_carnival_relic_flak_bombs": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "cast",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Telescope"
+      ]
+    },
+    "item_dark_carnival_relic_pyromancers_flint": {
+      "features": [
+        "cd",
+        "heal",
+        "spell",
+        "mana",
+        "team"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_kazurai_katana": {
+      "features": [
+        "dmg",
+        "as",
+        "crit",
+        "proc"
+      ],
+      "targets": [
+        "Daedalus",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_flux_repulsor": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "mana",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_frenzied_whistle": {
+      "features": [
+        "mregen",
+        "mana",
+        "move",
+        "cd",
+        "str"
+      ],
+      "targets": [
+        "Octarine Core",
+        "Spell Prism",
+        "Slippers of the Abyss"
+      ]
+    },
+    "item_dark_carnival_relic_froglings": {
+      "features": [
+        "cd",
+        "mana",
+        "team",
+        "heal"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_frogling_flippers": {
+      "features": [
+        "str",
+        "spell",
+        "hp",
+        "cd",
+        "slife"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_frostbite_skull": {
+      "features": [
+        "int",
+        "spell",
+        "proc",
+        "cd"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Parasma"
+      ]
+    },
+    "item_dark_carnival_relic_frosty_locket": {
+      "features": [
+        "spell",
+        "cd",
+        "team",
+        "heal",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_tether": {
+      "features": [
+        "regen",
+        "mregen",
+        "heal",
+        "team"
+      ],
+      "targets": [
+        "Guardian Greaves",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_emberfall_gauntlets": {
+      "features": [
+        "as",
+        "dmg",
+        "int",
+        "proc",
+        "range"
+      ],
+      "targets": [
+        "Parasma",
+        "Witch Blade",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_gatling_core": {
+      "features": [
+        "dmg",
+        "crit",
+        "life",
+        "proc"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_gleaming_hammer": {
+      "features": [
+        "heal",
+        "team",
+        "cd",
+        "hp",
+        "str"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_gorgons_gem": {
+      "features": [
+        "mana",
+        "int",
+        "mregen",
+        "spell"
+      ],
+      "targets": [
+        "Octarine Core",
+        "Starforge"
+      ]
+    },
+    "item_dark_carnival_relic_curiosity": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "int"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_gravediggers_cloak": {
+      "features": [
+        "cd",
+        "hp",
+        "heal",
+        "team",
+        "mana"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_gummy_vitamin": {
+      "features": [
+        "as",
+        "str",
+        "dmg",
+        "summon"
+      ],
+      "targets": [
+        "Apex",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_heavy_dice": {
+      "features": [
+        "move",
+        "as",
+        "proc",
+        "str",
+        "dmg"
+      ],
+      "targets": [
+        "Slippers of the Abyss",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_hexbloom_orchid": {
+      "features": [
+        "as",
+        "proc",
+        "dmg",
+        "control",
+        "shred"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Mjollnir"
+      ]
+    },
+    "item_dark_carnival_relic_hypnotic_salts": {
+      "features": [
+        "dmg",
+        "life",
+        "crit",
+        "as",
+        "status"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_imperators_regalia": {
+      "features": [
+        "move",
+        "cd",
+        "str",
+        "hp",
+        "control"
+      ],
+      "targets": [
+        "Slippers of the Abyss",
+        "Giant's Ring"
+      ]
+    },
+    "item_dark_carnival_relic_ishkafels_kaleidoscope": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "mana",
+        "armor"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_jaw_of_the_vile": {
+      "features": [
+        "hp",
+        "life",
+        "dmg",
+        "heal"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_deploy_turrets": {
+      "features": [
+        "cd",
+        "mana",
+        "summon",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Octarine Core"
+      ]
+    },
+    "item_dark_carnival_relic_caustic_finale": {
+      "features": [
+        "cd",
+        "control",
+        "spell",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_kraws_old_faithful": {
+      "features": [
+        "dmg",
+        "life",
+        "cd",
+        "crit",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Penta-Edged Sword"
+      ]
+    },
+    "item_dark_carnival_relic_legion_standard": {
+      "features": [
+        "dmg",
+        "str",
+        "armor",
+        "hp",
+        "control"
+      ],
+      "targets": [
+        "Penta-Edged Sword",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_lifeline_chain": {
+      "features": [
+        "team",
+        "armor",
+        "cd",
+        "hp",
+        "heal"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Trickster Cloak"
+      ]
+    },
+    "item_dark_carnival_relic_overload": {
+      "features": [
+        "mana",
+        "as",
+        "dmg",
+        "cd"
+      ],
+      "targets": [
+        "Starforge",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_shukuchi": {
+      "features": [
+        "move",
+        "cd",
+        "spell",
+        "control"
+      ],
+      "targets": [
+        "Force Boots",
+        "Slippers of the Abyss"
+      ]
+    },
+    "item_dark_carnival_relic_medic_spring": {
+      "features": [
+        "cd",
+        "cast",
+        "hp",
+        "spell",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Force Boots"
+      ]
+    },
+    "item_dark_carnival_relic_miasma_fang": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "mana",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_miniature_igloo": {
+      "features": [
+        "heal",
+        "team",
+        "cd",
+        "control",
+        "mana"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_moonlit_fletching": {
+      "features": [
+        "spell",
+        "cd",
+        "cast",
+        "mana",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_moonstrider_saddle": {
+      "features": [
+        "cd",
+        "team",
+        "move",
+        "heal",
+        "mres"
+      ],
+      "targets": [
+        "Force Boots",
+        "Boots of Bearing"
+      ]
+    },
+    "item_dark_carnival_relic_napalm_array": {
+      "features": [
+        "dmg",
+        "as",
+        "proc",
+        "crit",
+        "range"
+      ],
+      "targets": [
+        "Ballista",
+        "Daedalus",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_nesting_urn": {
+      "features": [
+        "cd",
+        "mana",
+        "summon",
+        "hp",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Book of the Dead"
+      ]
+    },
+    "item_dark_carnival_relic_moon_glaive": {
+      "features": [
+        "dmg",
+        "as",
+        "proc",
+        "crit"
+      ],
+      "targets": [
+        "Ballista",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_nishai_totem": {
+      "features": [
+        "cd",
+        "mana",
+        "spell",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_nothl_sigil": {
+      "features": [
+        "cd",
+        "dmg",
+        "team",
+        "attr",
+        "as"
+      ],
+      "targets": [
+        "Trident",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_berserkers_blood": {
+      "features": [
+        "regen",
+        "str",
+        "hp",
+        "heal",
+        "cd"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Heart of Tarrasque",
+        "Paladin Sword"
+      ]
+    },
+    "item_dark_carnival_relic_old_pebble": {
+      "features": [
+        "dmg",
+        "armor",
+        "move",
+        "hp"
+      ],
+      "targets": [
+        "Havoc Hammer",
+        "Giant's Ring"
+      ]
+    },
+    "item_dark_carnival_relic_lightning_hands": {
+      "features": [
+        "int",
+        "as",
+        "proc",
+        "dmg"
+      ],
+      "targets": [
+        "Parasma",
+        "Witch Blade",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_oyo_malt_draught": {
+      "features": [
+        "status",
+        "hp",
+        "armor",
+        "mres"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_healing_hammer": {
+      "features": [
+        "dmg",
+        "as",
+        "heal",
+        "team"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_supernova": {
+      "features": [
+        "str",
+        "hp",
+        "regen",
+        "spell"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_planeshifting_gauntlets": {
+      "features": [
+        "cd",
+        "move",
+        "spell",
+        "str",
+        "mana"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_pocket_mirror": {
+      "features": [
+        "cd",
+        "control",
+        "summon",
+        "mana",
+        "spell"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Refresher Orb"
+      ]
+    },
+    "item_dark_carnival_relic_porters_gauntlets": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "str",
+        "hp"
+      ],
+      "targets": [
+        "Havoc Hammer",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_prayer_beads": {
+      "features": [
+        "cd",
+        "team",
+        "mana",
+        "mregen",
+        "heal"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_pulsar_explosion": {
+      "features": [
+        "spell",
+        "cd",
+        "str",
+        "mana",
+        "heal"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_pyrebrand": {
+      "features": [
+        "regen",
+        "hp",
+        "heal",
+        "str",
+        "cd"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Paladin Sword",
+        "Heart of Tarrasque"
+      ]
+    },
+    "item_dark_carnival_relic_quantum_knuckles": {
+      "features": [
+        "int",
+        "dmg",
+        "as",
+        "armor",
+        "cd"
+      ],
+      "targets": [
+        "Parasma",
+        "Witch Blade",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_rage_band": {
+      "features": [
+        "dmg",
+        "as",
+        "proc",
+        "crit",
+        "life"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_raging_rotor": {
+      "features": [
+        "cd",
+        "mana",
+        "mregen",
+        "armor",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Octarine Core",
+        "Quickening Charm"
+      ]
+    },
+    "item_dark_carnival_relic_rampage_paws": {
+      "features": [
+        "cd",
+        "status",
+        "life",
+        "hp",
+        "as"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Paladin Sword"
+      ]
+    },
+    "item_dark_carnival_relic_goblins_greed": {
+      "features": [
+        "aoe",
+        "dmg",
+        "spell",
+        "proc"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_resonant_uchigatana": {
+      "features": [
+        "dmg",
+        "crit",
+        "life",
+        "aoe",
+        "cd"
+      ],
+      "targets": [
+        "Penta-Edged Sword",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_restless_round": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "control",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_revenant_charm": {
+      "features": [
+        "cd",
+        "control",
+        "spell",
+        "mana",
+        "summon"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_reverberating_gloves": {
+      "features": [
+        "as",
+        "dmg",
+        "armor",
+        "hp",
+        "cd"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_rift_aid_kit": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "armor",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_bristleback": {
+      "features": [
+        "armor",
+        "hp",
+        "mres",
+        "regen"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_whirling_death": {
+      "features": [
+        "armor",
+        "cd",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Shiva's Guard",
+        "Arcanist's Armor"
+      ]
+    },
+    "item_dark_carnival_relic_rocket_rig": {
+      "features": [
+        "spell",
+        "cd",
+        "slife",
+        "mana",
+        "mregen"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism",
+        "Bloodstone"
+      ]
+    },
+    "item_dark_carnival_relic_royal_escort_sash": {
+      "features": [
+        "team",
+        "heal",
+        "hp",
+        "armor",
+        "cd"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_runic_infusion": {
+      "features": [
+        "cd",
+        "attr",
+        "dmg",
+        "spell"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_frostbound_compass": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "mana",
+        "int"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_sanctified_shroud": {
+      "features": [
+        "spell",
+        "cd",
+        "heal",
+        "team",
+        "hp"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_sawed_off_barrel": {
+      "features": [
+        "dmg",
+        "proc",
+        "cd",
+        "crit",
+        "control"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Ballista"
+      ]
+    },
+    "item_dark_carnival_relic_scattering_prism": {
+      "features": [
+        "dmg",
+        "range",
+        "proc",
+        "crit",
+        "cd"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_sea_legs": {
+      "features": [
+        "move",
+        "cd",
+        "spell",
+        "mana",
+        "control"
+      ],
+      "targets": [
+        "Slippers of the Abyss",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_seed_repeater": {
+      "features": [
+        "as",
+        "dmg",
+        "proc",
+        "crit",
+        "range"
+      ],
+      "targets": [
+        "Ballista",
+        "Watcher's Gaze"
+      ]
+    },
+    "item_dark_carnival_relic_serpent_locket": {
+      "features": [
+        "team",
+        "as",
+        "dmg",
+        "proc",
+        "cd"
+      ],
+      "targets": [
+        "Vladmir's Offering",
+        "Trident"
+      ]
+    },
+    "item_dark_carnival_relic_shadow_wave": {
+      "features": [
+        "hp",
+        "heal",
+        "team",
+        "armor"
+      ],
+      "targets": [
+        "Arcanist's Armor",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_shadowhawks_charm": {
+      "features": [
+        "cd",
+        "dmg",
+        "life",
+        "move",
+        "crit"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Paladin Sword"
+      ]
+    },
+    "item_dark_carnival_relic_sharp_shredders": {
+      "features": [
+        "dmg",
+        "crit",
+        "as",
+        "life",
+        "proc"
+      ],
+      "targets": [
+        "Vindicator's Axe",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_mark": {
+      "features": [
+        "dmg",
+        "crit",
+        "proc",
+        "cd"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Penta-Edged Sword"
+      ]
+    },
+    "item_dark_carnival_relic_shopkeepers_favor": {
+      "features": [],
+      "targets": []
+    },
+    "item_dark_carnival_relic_side_gunner": {
+      "features": [
+        "dmg",
+        "area",
+        "summon"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_bone_guard": {
+      "features": [
+        "area",
+        "summon",
+        "dmg",
+        "spell"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_wild_raptors": {
+      "features": [
+        "str",
+        "hp",
+        "control",
+        "spell"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_eldwurms_heart": {
+      "features": [
+        "dmg",
+        "as",
+        "proc",
+        "aoe"
+      ],
+      "targets": [
+        "Mjollnir",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_smoldering_soul": {
+      "features": [
+        "dmg",
+        "as",
+        "crit",
+        "proc",
+        "range"
+      ],
+      "targets": [
+        "Ballista",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_tag_team": {
+      "features": [
+        "armor",
+        "hp",
+        "shred",
+        "dmg"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Shiva's Guard"
+      ]
+    },
+    "item_dark_carnival_relic_solar_mirror": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "cast",
+        "int"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic"
+      ]
+    },
+    "item_dark_carnival_relic_solar_battery": {
+      "features": [
+        "dmg",
+        "crit",
+        "heal",
+        "life",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_spare_coil": {
+      "features": [
+        "cd",
+        "spell",
+        "hp",
+        "armor",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Shiva's Guard"
+      ]
+    },
+    "item_dark_carnival_relic_spectral_prowlers": {
+      "features": [
+        "move",
+        "dmg",
+        "control"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_spiteblood_gland": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "control",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_splintered_bolt": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "target",
+        "int"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Devil's Will"
+      ]
+    },
+    "item_dark_carnival_relic_spread_shooter": {
+      "features": [
+        "proc",
+        "dmg",
+        "shred",
+        "cd",
+        "range"
+      ],
+      "targets": [
+        "Watcher's Gaze",
+        "Ballista"
+      ]
+    },
+    "item_dark_carnival_relic_springstep_boots": {
+      "features": [
+        "dmg",
+        "life",
+        "crit",
+        "as",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Satanic"
+      ]
+    },
+    "item_dark_carnival_relic_squirrel_scope": {
+      "features": [
+        "spell",
+        "cd",
+        "cast",
+        "control",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_arcane_bolt": {
+      "features": [
+        "int",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Apex"
+      ]
+    },
+    "item_dark_carnival_relic_starcallers_sight": {
+      "features": [
+        "spell",
+        "mana",
+        "cd",
+        "status",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_stomping_metronome": {
+      "features": [
+        "cd",
+        "mana",
+        "team",
+        "heal",
+        "str"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Wand of the Brine"
+      ]
+    },
+    "item_dark_carnival_relic_stonehall_gauntlet": {
+      "features": [
+        "as",
+        "dmg",
+        "life",
+        "armor",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_stormcrafters_armor": {
+      "features": [
+        "hp",
+        "armor",
+        "regen",
+        "spell"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Vermillion Robe"
+      ]
+    },
+    "item_dark_carnival_relic_strygwyrs_tooth": {
+      "features": [
+        "hp",
+        "heal",
+        "regen",
+        "area"
+      ],
+      "targets": [
+        "Heart of Tarrasque",
+        "Paladin Sword"
+      ]
+    },
+    "item_dark_carnival_relic_sugarsnaps": {
+      "features": [
+        "heal",
+        "team",
+        "cd",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Wand of the Brine",
+        "Guardian Greaves"
+      ]
+    },
+    "item_dark_carnival_relic_sunbreeze_twine": {
+      "features": [
+        "cd",
+        "dmg",
+        "control",
+        "spell",
+        "mana"
+      ],
+      "targets": [
+        "Trident",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_sunburst_quiver": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "control",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_sunward_armor": {
+      "features": [
+        "armor",
+        "hp",
+        "dmg",
+        "str",
+        "regen"
+      ],
+      "targets": [
+        "Giant's Ring",
+        "Paladin Sword"
+      ]
+    },
+    "item_dark_carnival_relic_swan_song_score": {
+      "features": [
+        "spell",
+        "cd",
+        "area",
+        "mana",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_meteoric_lodestone": {
+      "features": [
+        "spell",
+        "cd",
+        "control",
+        "mana",
+        "int"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_tempest_wraps": {
+      "features": [
+        "dmg",
+        "crit",
+        "life",
+        "as",
+        "str"
+      ],
+      "targets": [
+        "Paladin Sword",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_tiny_boat": {
+      "features": [
+        "cd",
+        "spell",
+        "control",
+        "mana",
+        "hp"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Havoc Hammer"
+      ]
+    },
+    "item_dark_carnival_relic_total_rebuke": {
+      "features": [
+        "dmg",
+        "crit",
+        "shred",
+        "cd",
+        "str"
+      ],
+      "targets": [
+        "Penta-Edged Sword",
+        "Daedalus"
+      ]
+    },
+    "item_dark_carnival_relic_training_scope": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "cast",
+        "target"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    "item_dark_carnival_relic_trample_hooves": {
+      "features": [
+        "move",
+        "dmg",
+        "crit",
+        "str"
+      ],
+      "targets": [
+        "Slippers of the Abyss",
+        "Penta-Edged Sword"
+      ]
+    },
+    "item_dark_carnival_relic_trick_hatchets": {
+      "features": [
+        "cd",
+        "dmg",
+        "proc",
+        "as",
+        "control"
+      ],
+      "targets": [
+        "Trident",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_fatal_bonds": {
+      "features": [
+        "control",
+        "cd",
+        "spell",
+        "area"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_unicycle": {
+      "features": [
+        "move",
+        "control",
+        "dmg"
+      ],
+      "targets": []
+    },
+    "item_dark_carnival_relic_veil_of_avernus": {
+      "features": [
+        "hp",
+        "regen",
+        "armor",
+        "status"
+      ],
+      "targets": [
+        "Heart of Tarrasque",
+        "Trickster Cloak"
+      ]
+    },
+    "item_dark_carnival_relic_veilwalkers_shroud": {
+      "features": [
+        "dmg",
+        "as",
+        "crit",
+        "proc",
+        "cd"
+      ],
+      "targets": [
+        "Ballista",
+        "Vindicator's Axe"
+      ]
+    },
+    "item_dark_carnival_relic_death_ward": {
+      "features": [
+        "cd",
+        "mana",
+        "summon",
+        "control"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Book of the Dead"
+      ]
+    },
+    "item_dark_carnival_relic_warped_saw": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "slife",
+        "armor"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_wheel_of_fortune": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "control",
+        "cast"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_whirlwind_rig": {
+      "features": [
+        "cd",
+        "spell",
+        "mana",
+        "armor",
+        "move"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Shiva's Guard"
+      ]
+    },
+    "item_dark_carnival_relic_wingmans_badge": {
+      "features": [
+        "spell",
+        "cd",
+        "mana",
+        "area",
+        "control"
+      ],
+      "targets": [
+        "Timeless Relic",
+        "Spell Prism"
+      ]
+    },
+    "item_dark_carnival_relic_wizards_staff": {
+      "features": [
+        "cd",
+        "mana",
+        "spell",
+        "cast",
+        "team"
+      ],
+      "targets": [
+        "Spell Prism",
+        "Telescope"
+      ]
+    },
+    "item_dark_carnival_relic_fire_remnant": {
+      "features": [
+        "attr",
+        "spell",
+        "move",
+        "hp"
+      ],
+      "targets": [
+        "Apex",
+        "Treads of Ermacor"
+      ]
+    },
+    "item_dark_carnival_relic_blade_dance": {
+      "features": [
+        "agi",
+        "dmg",
+        "as",
+        "proc"
+      ],
+      "targets": [
+        "Apex",
+        "Butterfly"
+      ]
+    },
+    "item_dark_carnival_relic_tailwind": {
+      "features": [
+        "as",
+        "dmg",
+        "move",
+        "proc"
+      ],
+      "targets": [
+        "Elven Tunic",
+        "Vindicator's Axe"
+      ]
+    }
+  },
+  "items": {
+    "apex": [
+      "attr",
+      "str",
+      "agi",
+      "int"
+    ],
+    "arcanistsarmor": [
+      "team",
+      "armor",
+      "heal",
+      "hp",
+      "mres",
+      "regen"
+    ],
+    "ballista": [
+      "range",
+      "dmg",
+      "proc",
+      "agi",
+      "control"
+    ],
+    "bookofthedead": [
+      "summon",
+      "str",
+      "int",
+      "team"
+    ],
+    "devilswill": [
+      "magic",
+      "target",
+      "cast",
+      "mana",
+      "hp",
+      "int"
+    ],
+    "elventunic": [
+      "as",
+      "armor",
+      "move"
+    ],
+    "forceboots": [
+      "move",
+      "regen",
+      "hp",
+      "team",
+      "control"
+    ],
+    "giantsring": [
+      "str",
+      "hp",
+      "regen",
+      "move",
+      "area"
+    ],
+    "havochammer": [
+      "str",
+      "dmg",
+      "area",
+      "control"
+    ],
+    "khanda": [
+      "target",
+      "dmg",
+      "crit",
+      "mana",
+      "regen",
+      "spell"
+    ],
+    "minotaurhorn": [
+      "str",
+      "hp",
+      "status",
+      "control",
+      "move"
+    ],
+    "paladinsword": [
+      "life",
+      "heal",
+      "dmg",
+      "str",
+      "slife"
+    ],
+    "pentaedgedsword": [
+      "dmg",
+      "crit",
+      "control",
+      "armor",
+      "range"
+    ],
+    "princesknife": [
+      "control",
+      "dmg",
+      "proc",
+      "hp",
+      "mres",
+      "mregen"
+    ],
+    "slippersoftheabyss": [
+      "move",
+      "dmg",
+      "as",
+      "status",
+      "armor"
+    ],
+    "spellprism": [
+      "cd",
+      "attr",
+      "regen",
+      "mregen"
+    ],
+    "telescope": [
+      "cast",
+      "range",
+      "team",
+      "mana",
+      "int",
+      "mregen"
+    ],
+    "timelessrelic": [
+      "spell",
+      "control",
+      "int",
+      "hp"
+    ],
+    "treadsofermacor": [
+      "attr",
+      "as",
+      "move",
+      "str",
+      "agi",
+      "int"
+    ],
+    "trickstercloak": [
+      "team",
+      "armor",
+      "mres",
+      "move",
+      "hp"
+    ],
+    "trident": [
+      "attr",
+      "spell",
+      "dmg",
+      "as",
+      "status",
+      "heal"
+    ],
+    "vermillionrobe": [
+      "armor",
+      "hp",
+      "team",
+      "regen",
+      "area"
+    ],
+    "vindicatorsaxe": [
+      "as",
+      "dmg",
+      "life",
+      "agi",
+      "move"
+    ],
+    "wandofthebrine": [
+      "team",
+      "heal",
+      "spell",
+      "int",
+      "mregen"
+    ],
+    "watchersgaze": [
+      "shred",
+      "dmg",
+      "control",
+      "armor",
+      "regen"
+    ],
+    "enchantedquiver": [
+      "range",
+      "proc",
+      "dmg",
+      "int"
+    ],
+    "fairystrinket": [
+      "spell",
+      "mana",
+      "hp",
+      "int"
+    ],
+    "keenoptic": [
+      "cast",
+      "mregen",
+      "int"
+    ],
+    "peltoftheoldwolf": [
+      "armor",
+      "move"
+    ],
+    "quickeningcharm": [
+      "cd",
+      "regen",
+      "mregen"
+    ],
+    "vambrace": [
+      "attr",
+      "str",
+      "agi",
+      "int"
+    ],
+    "aetherlens": [
+      "cast",
+      "mana",
+      "mregen"
+    ],
+    "aghanimsscepter": [
+      "attr",
+      "hp",
+      "mana"
+    ],
+    "aghanimsshard": [],
+    "arcaneblink": [
+      "move",
+      "cd",
+      "mana"
+    ],
+    "arcaneboots": [
+      "mana",
+      "mregen",
+      "team",
+      "move"
+    ],
+    "armletofmordiggian": [
+      "str",
+      "dmg",
+      "armor",
+      "as"
+    ],
+    "assaultcuirass": [
+      "armor",
+      "as",
+      "shred",
+      "team"
+    ],
+    "battlefury": [
+      "dmg",
+      "aoe",
+      "regen",
+      "mregen"
+    ],
+    "blackkingbar": [
+      "status",
+      "mres",
+      "hp",
+      "dmg",
+      "str"
+    ],
+    "blinkdagger": [
+      "move"
+    ],
+    "bloodstone": [
+      "slife",
+      "hp",
+      "mana",
+      "int"
+    ],
+    "bloodthorn": [
+      "control",
+      "as",
+      "dmg",
+      "proc",
+      "mregen"
+    ],
+    "bootsofbearing": [
+      "move",
+      "team",
+      "as",
+      "heal"
+    ],
+    "bracer": [
+      "str",
+      "hp",
+      "regen"
+    ],
+    "butterfly": [
+      "agi",
+      "as",
+      "dmg",
+      "armor"
+    ],
+    "caduceus": [
+      "team",
+      "spell",
+      "move",
+      "cast"
+    ],
+    "consecratedwraps": [
+      "team",
+      "heal",
+      "hp"
+    ],
+    "crellascrozier": [
+      "spell",
+      "mregen",
+      "armor",
+      "control"
+    ],
+    "crimsonguard": [
+      "armor",
+      "hp",
+      "team",
+      "regen"
+    ],
+    "crystalys": [
+      "crit",
+      "dmg"
+    ],
+    "daedalus": [
+      "crit",
+      "dmg"
+    ],
+    "dagon": [
+      "target",
+      "spell",
+      "int"
+    ],
+    "dagon2": [
+      "target",
+      "spell",
+      "int"
+    ],
+    "dagon3": [
+      "target",
+      "spell",
+      "int"
+    ],
+    "dagon4": [
+      "target",
+      "spell",
+      "int"
+    ],
+    "dagon5": [
+      "target",
+      "spell",
+      "int"
+    ],
+    "desolator": [
+      "shred",
+      "dmg"
+    ],
+    "dragonlance": [
+      "range",
+      "agi",
+      "str"
+    ],
+    "echosabre": [
+      "proc",
+      "as",
+      "dmg",
+      "str",
+      "mregen"
+    ],
+    "etherealblade": [
+      "spell",
+      "target",
+      "control",
+      "int"
+    ],
+    "eulsscepterofdivinity": [
+      "control",
+      "mregen",
+      "move",
+      "int"
+    ],
+    "eyeofskadi": [
+      "attr",
+      "control",
+      "hp",
+      "mana"
+    ],
+    "falconblade": [
+      "dmg",
+      "hp",
+      "mregen"
+    ],
+    "forcestaff": [
+      "move",
+      "team",
+      "int"
+    ],
+    "gleipnir": [
+      "control",
+      "aoe",
+      "proc",
+      "mana",
+      "dmg"
+    ],
+    "glimmercape": [
+      "team",
+      "mres",
+      "control"
+    ],
+    "guardiangreaves": [
+      "heal",
+      "team",
+      "mana",
+      "armor",
+      "move",
+      "mregen"
+    ],
+    "harpoon": [
+      "dmg",
+      "control",
+      "proc",
+      "str",
+      "mregen"
+    ],
+    "hurricanepike": [
+      "range",
+      "move",
+      "dmg",
+      "agi",
+      "str"
+    ],
+    "hydrasbreath": [
+      "dmg",
+      "proc",
+      "life"
+    ],
+    "kaya": [
+      "spell",
+      "int",
+      "mregen"
+    ],
+    "kayaandsange": [
+      "spell",
+      "str",
+      "int",
+      "mregen",
+      "heal"
+    ],
+    "maelstrom": [
+      "proc",
+      "aoe",
+      "dmg"
+    ],
+    "mageslayer": [
+      "mres",
+      "dmg",
+      "proc",
+      "as"
+    ],
+    "mantastyle": [
+      "agi",
+      "as",
+      "move",
+      "attr",
+      "summon"
+    ],
+    "maskofmadness": [
+      "as",
+      "life",
+      "dmg",
+      "move"
+    ],
+    "mekansm": [
+      "team",
+      "heal",
+      "armor"
+    ],
+    "meteorhammer": [
+      "spell",
+      "mana",
+      "mregen",
+      "int"
+    ],
+    "mjollnir": [
+      "proc",
+      "aoe",
+      "as",
+      "dmg"
+    ],
+    "monkeykingbar": [
+      "proc",
+      "dmg",
+      "as"
+    ],
+    "moonshard": [
+      "as"
+    ],
+    "necronomicon": [
+      "summon",
+      "str",
+      "mana"
+    ],
+    "necronomicon2": [
+      "summon",
+      "str",
+      "mana"
+    ],
+    "necronomicon3": [
+      "summon",
+      "str",
+      "mana"
+    ],
+    "nulltalisman": [
+      "int",
+      "mana",
+      "mregen"
+    ],
+    "octarinecore": [
+      "cd",
+      "hp",
+      "mana",
+      "mregen"
+    ],
+    "orchidmalevolence": [
+      "control",
+      "dmg",
+      "as",
+      "mregen"
+    ],
+    "overwhelmingblink": [
+      "move",
+      "str",
+      "area",
+      "control"
+    ],
+    "parasma": [
+      "int",
+      "proc",
+      "spell",
+      "control",
+      "dmg"
+    ],
+    "phaseboots": [
+      "armor",
+      "move",
+      "dmg"
+    ],
+    "phylactery": [
+      "target",
+      "spell",
+      "control",
+      "hp",
+      "mana"
+    ],
+    "pipeofinsight": [
+      "team",
+      "mres",
+      "hp",
+      "regen"
+    ],
+    "powertreads": [
+      "as",
+      "attr",
+      "move"
+    ],
+    "radiance": [
+      "area",
+      "magic",
+      "dmg",
+      "armor"
+    ],
+    "refresherorb": [
+      "cd",
+      "regen",
+      "mregen",
+      "mana"
+    ],
+    "ristulsdevotion": [
+      "team",
+      "life",
+      "slife",
+      "dmg",
+      "mregen",
+      "armor"
+    ],
+    "rodofatos": [
+      "control",
+      "cast",
+      "mana",
+      "int"
+    ],
+    "sabatonsofmordiggian": [
+      "str",
+      "dmg",
+      "armor",
+      "move",
+      "as"
+    ],
+    "sange": [
+      "str",
+      "heal",
+      "status"
+    ],
+    "sangeandyasha": [
+      "str",
+      "agi",
+      "as",
+      "status",
+      "heal",
+      "move"
+    ],
+    "satanic": [
+      "life",
+      "dmg",
+      "str",
+      "hp"
+    ],
+    "shivasguard": [
+      "armor",
+      "magic",
+      "control",
+      "hp",
+      "team"
+    ],
+    "solarcrest": [
+      "team",
+      "armor",
+      "as",
+      "move"
+    ],
+    "soulring": [
+      "mana",
+      "hp",
+      "str"
+    ],
+    "starforge": [
+      "spell",
+      "int",
+      "mregen",
+      "mana",
+      "area"
+    ],
+    "swiftblink": [
+      "move",
+      "agi",
+      "as",
+      "dmg"
+    ],
+    "tranquilboots": [
+      "move",
+      "regen"
+    ],
+    "unwaveringcondition": [
+      "mres",
+      "status"
+    ],
+    "vanguard": [
+      "hp",
+      "armor",
+      "regen"
+    ],
+    "veilofdiscord": [
+      "spell",
+      "armor",
+      "regen",
+      "area"
+    ],
+    "vladmirsoffering": [
+      "team",
+      "life",
+      "dmg",
+      "mregen",
+      "armor"
+    ],
+    "windwaker": [
+      "move",
+      "control",
+      "team",
+      "mregen"
+    ],
+    "witchblade": [
+      "int",
+      "proc",
+      "as",
+      "control"
+    ],
+    "wraithband": [
+      "agi",
+      "as",
+      "armor"
+    ],
+    "yasha": [
+      "agi",
+      "as",
+      "move"
+    ],
+    "yashaandkaya": [
+      "agi",
+      "int",
+      "as",
+      "spell",
+      "mregen"
+    ],
+    "abyssalblade": [
+      "control",
+      "dmg",
+      "hp",
+      "str"
+    ],
+    "blademail": [
+      "armor",
+      "dmg",
+      "hp"
+    ],
+    "bootsoftravel": [
+      "move"
+    ],
+    "bootsoftravel2": [
+      "move"
+    ],
+    "diffusalblade": [
+      "agi",
+      "as",
+      "dmg",
+      "control"
+    ],
+    "disperser": [
+      "agi",
+      "dmg",
+      "control",
+      "move"
+    ],
+    "drumofendurance": [
+      "team",
+      "as",
+      "move"
+    ],
+    "ghostscepter": [
+      "status",
+      "armor"
+    ],
+    "heartoftarrasque": [
+      "hp",
+      "str",
+      "regen"
+    ],
+    "lotusorb": [
+      "team",
+      "armor",
+      "mana",
+      "mregen"
+    ],
+    "nullifier": [
+      "dmg",
+      "control",
+      "armor"
+    ],
+    "oblivionstaff": [
+      "as",
+      "int",
+      "dmg",
+      "mregen"
+    ],
+    "pavise": [
+      "team",
+      "armor",
+      "hp"
+    ],
+    "revenantsbrooch": [
+      "dmg",
+      "spell",
+      "proc"
+    ],
+    "shadowblade": [
+      "move",
+      "dmg",
+      "as"
+    ],
+    "silveredge": [
+      "dmg",
+      "as",
+      "control"
+    ],
+    "skullbasher": [
+      "control",
+      "dmg",
+      "str"
+    ],
+    "specialistsarray": [
+      "proc",
+      "dmg",
+      "agi"
+    ],
+    "wraithpact": [
+      "team",
+      "armor",
+      "hp"
+    ],
+    "beltofstrength": [
+      "str",
+      "hp"
+    ],
+    "bladeofalacrity": [
+      "agi",
+      "as",
+      "armor"
+    ],
+    "bladesofattack": [
+      "dmg"
+    ],
+    "orbofblight": [
+      "shred",
+      "dmg"
+    ],
+    "bootsofspeed": [
+      "move"
+    ],
+    "bandofelvenskin": [
+      "agi",
+      "as",
+      "armor"
+    ],
+    "broadsword": [
+      "dmg"
+    ],
+    "broomhandle": [
+      "dmg",
+      "range",
+      "armor"
+    ],
+    "buckler": [
+      "armor",
+      "team"
+    ],
+    "chainmail": [
+      "armor"
+    ],
+    "chasmstone": [
+      "area"
+    ],
+    "circlet": [
+      "attr"
+    ],
+    "claymore": [
+      "dmg"
+    ],
+    "cloak": [
+      "mres"
+    ],
+    "crown": [
+      "attr"
+    ],
+    "demonedge": [
+      "dmg"
+    ],
+    "diadem": [
+      "attr"
+    ],
+    "eaglesong": [
+      "agi",
+      "as",
+      "armor"
+    ],
+    "energybooster": [
+      "mana"
+    ],
+    "fluffyhat": [
+      "hp"
+    ],
+    "gauntletsofstrength": [
+      "str",
+      "hp"
+    ],
+    "glovesofhaste": [
+      "as"
+    ],
+    "helmofironwill": [
+      "armor",
+      "regen"
+    ],
+    "hyperstone": [
+      "as"
+    ],
+    "mantleofintelligence": [
+      "int",
+      "mana"
+    ],
+    "mithrilhammer": [
+      "dmg"
+    ],
+    "morbidmask": [
+      "life"
+    ],
+    "mysticstaff": [
+      "int",
+      "mana"
+    ],
+    "ogreaxe": [
+      "str",
+      "hp"
+    ],
+    "orbofvenom": [
+      "control",
+      "proc"
+    ],
+    "perseverance": [
+      "regen",
+      "mregen"
+    ],
+    "pointbooster": [
+      "hp",
+      "mana"
+    ],
+    "quarterstaff": [
+      "dmg",
+      "as"
+    ],
+    "quellingblade": [
+      "dmg"
+    ],
+    "reaver": [
+      "str",
+      "hp"
+    ],
+    "sacredrelic": [
+      "dmg"
+    ],
+    "ringofhealth": [
+      "regen"
+    ],
+    "ringofprotection": [
+      "armor"
+    ],
+    "robeofthemagi": [
+      "int",
+      "mana"
+    ],
+    "shadowamulet": [
+      "control"
+    ],
+    "shawl": [
+      "mres"
+    ],
+    "slippersofagility": [
+      "agi"
+    ],
+    "sagesmask": [
+      "mregen"
+    ],
+    "staffofwizardry": [
+      "int",
+      "mana"
+    ],
+    "talismanofevasion": [
+      "armor"
+    ],
+    "ultimateorb": [
+      "attr",
+      "str",
+      "agi",
+      "int"
+    ],
+    "vampirefangs": [
+      "life",
+      "slife"
+    ],
+    "vitalitybooster": [
+      "hp"
+    ],
+    "voidstone": [
+      "mregen"
+    ],
+    "voodoomask": [
+      "slife"
+    ],
+    "windlace": [
+      "move"
+    ],
+    "wizardhat": [
+      "mana"
+    ],
+    "blitzknuckles": [
+      "as"
+    ],
+    "headdress": [
+      "regen",
+      "heal",
+      "team"
+    ],
+    "orboffrost": [
+      "control",
+      "proc"
+    ],
+    "platemail": [
+      "armor"
+    ],
+    "ringofbasilius": [
+      "mregen",
+      "team"
+    ],
+    "ringofregen": [
+      "regen"
+    ],
+    "ringoftarrasque": [
+      "hp",
+      "regen"
+    ],
+    "soulbooster": [
+      "hp",
+      "mana"
+    ],
+    "splintmail": [
+      "armor"
+    ],
+    "tiaraofselemene": [
+      "mregen"
+    ]
+  },
+  "notes": "Авторские приоритеты по описаниям эффектов и рецептам существующего снимка данных. Не винрейты. Усиление способности не доказывает наследование характеристик призванными существами."
+}

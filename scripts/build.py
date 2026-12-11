@@ -53,6 +53,8 @@ def build(hosted=False, output=None, check=False):
     html = load_text("src", "index.html")
     raw_data = load_text("data", "game.json")
     game = json.loads(raw_data)
+    game["buildRules"] = json.loads(load_text("data", "build-rules.json"))
+    raw_data = json.dumps(game, ensure_ascii=False, separators=(",", ":"))
     required = {"heroes", "souvenirs", "items", "materials", "rounds", "extraAffixes", "bosses"}
     if not required <= set(game):
         raise ValueError("Incomplete game database")
@@ -75,7 +77,7 @@ def build(hosted=False, output=None, check=False):
         html = html.replace("Данные и изображения встроены в файл; соединение с интернетом не требуется.", "Игровая база включена в гайд. Для полностью автономного использования скачайте HTML в разделе сохранений.")
     values = {
         "__STYLES__": load_text("src", "app.css"),
-        "__SCRIPT__": load_text("src", "app.js"),
+        "__SCRIPT__": load_text("src", "build-planner.js") + "\n" + load_text("src", "app.js"),
         "__DATA__": safe_json_script(raw_data),
         "__ASSETS__": safe_json_script(json.dumps(asset_map(hosted, output, check), separators=(",", ":"))),
     }
