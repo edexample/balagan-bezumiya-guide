@@ -61,6 +61,16 @@ def build(hosted=False, output=None, check=False):
     if [r["n"] for r in game["rounds"]] != list(range(1, 16)):
         raise ValueError("Round sequence must be 1 through 15")
     if hosted:
+        for filename in ("favicon.svg", "favicon.png"):
+            source = ROOT / "assets" / "brand" / filename
+            target = output.parent / filename
+            if check:
+                if not target.is_file() or target.read_bytes() != source.read_bytes():
+                    raise ValueError(f"Generated favicon missing or stale: {filename}")
+            elif not target.is_file() or target.read_bytes() != source.read_bytes():
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(source.read_bytes())
+        html = html.replace("<title>", '<link rel="icon" type="image/png" sizes="64x64" href="./favicon.png"><link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg"><title>', 1)
         html = html.replace("img-src data:;", "img-src 'self' data:;")
         html = html.replace("Данные и изображения встроены в файл; соединение с интернетом не требуется.", "Игровая база включена в гайд. Для полностью автономного использования скачайте HTML в разделе сохранений.")
     values = {
